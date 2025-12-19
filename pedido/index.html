@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cardápio</title>
+  <meta name="description" content="Cardápio interativo da Sorveteria Gelato - peça pelo WhatsApp" />
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header" role="banner">
+      <div class="brand">
+        <h1 id="store-name">Sorveteria RB</h1>
+        <p class="tagline" id="store-tagline">Os melhores picolés da cidade!</p>
+      </div>
+      <div class="controls">
+        <label for="search" class="visually-hidden">Buscar sabor</label>
+        <input id="search" type="search" placeholder="Buscar sabor..." aria-label="Buscar sabores">
+      </div>
+    </header>
+
+    <main role="main">
+      <section class="menu-section" aria-labelledby="menu-title">
+        <h2 id="menu-title">Sabores Disponíveis</h2>
+        <div id="flavors-container" class="grid"></div>
+      </section>
+
+      <aside class="order-summary" aria-labelledby="order-title">
+        <h3 id="order-title">📋 Seu Pedido</h3>
+        <div id="order-items"></div>
+        <button id="whatsapp-btn" class="whatsapp-btn" disabled aria-disabled="true">
+          <span class="whatsapp-icon">📱</span>
+          <span id="order-button-text">Finalizar Pedido</span>
+        </button>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <small>© <span id="year"></span> Sorveteria RB — Feito com carinho.</small>
+    </footer>
+  </div>
+
+  <script src="scripts/app.js" defer></script>
+</body>
+</html>
